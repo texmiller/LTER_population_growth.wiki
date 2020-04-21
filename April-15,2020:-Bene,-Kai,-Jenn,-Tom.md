@@ -1,0 +1,11 @@
+Main topics we discussed:
+* For future climate simulations, we will manipulate the mean and variance of historical climate data, which is more tractable (and perhaps more reliable) than using downscaled projections. However, we can connect the simulation "experiments" to real projections by asking how much each LTER site is expected to change in climate mean or variability (this could even be based on recent trends in the historical climate record). 
+* Some LTER sites cover a lot of area and may include multiple climate environments. Our current approach assigns a climate time series to an LTER site based on its lat/long. To deal with within-site climate heterogeneity, we can apply a rule that if "sites" (within LTER site) are farther apart than a specified distance or climate difference then we will run analyses at the more local level of resolution, as long as lat/long is available. The crux of this issues is that responses to climate variation may be dependent on the baseline climate mean. A second way in which we could explore this is by looking at individual species that occur across multiple LTER sites. 
+* We talked a bit about trait data. There was some discussion of deriving "traits" (like degree of fluctuation) directly from the population time series; this would be convenient but perhaps a bit circular. For truly independent trait data, the easiest approach would be rather coarse traits like plant/animal or endotherm/ectotherm. Theory suggests a role for longevity so this would be good to access if we can. We discussed that we could split plants and animals and run them through different trait databases.
+
+Next steps:
+* Tom will work on pipeline code for climate simulations
+* Bene will keep writing
+* Aldo will fix popler (API crashed?) and pull out "sites" within LTER sites so we can see which ones have very different climates within LTER
+* Kai will figure out how to extract the slopes from linear gam fits. The goal here is that we want to differentiate non-linear responses from linear responses with a non-zero slope from linear responses with an effectively zero slope (which means SPEI is not a significant predictor for that species)
+* Jenn will think about trait covariates and Tom will send out the current trait database
